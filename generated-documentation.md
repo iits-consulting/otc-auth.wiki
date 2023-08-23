@@ -6,6 +6,12 @@ OTC-Auth Command Line Interface for managing OTC clouds
 otc-auth [command] [global flags] [command flags]
 ```
 
+### Global Flags
+
+```text
+      --skip-tls-verification   Skip TLS Verification. This is insecure. Either provide this argument or set the environment variable SKIP_TLS_VERIFICATION
+```
+
 ### Commands
 
 * [otc-auth access-token](#otc-auth-access-token)
@@ -32,6 +38,9 @@ otc-auth [command] [global flags] [command flags]
 * [otc-auth projects](#otc-auth-projects)
 * [otc-auth projects help](#otc-auth-projects-help)
 * [otc-auth projects list](#otc-auth-projects-list)
+* [otc-auth temp-access-token](#otc-auth-temp-access-token)
+* [otc-auth temp-access-token create](#otc-auth-temp-access-token-create)
+* [otc-auth temp-access-token help](#otc-auth-temp-access-token-help)
 
 # Commands
 
@@ -309,14 +318,15 @@ otc-auth login idp-oidc [flags]
 ### Command Flags
 
 ```text
-  -h, --help                    help for idp-oidc
-  -i, --idp-name string         Required for authentication with IdP.
-      --idp-url string          Required for authentication with IdP.
-  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
-  -p, --os-password string      Password for the OTC IAM system. Either provide this argument or set the environment variable OS_PASSWORD.
-  -u, --os-username string      Username for the OTC IAM system. Either provide this argument or set the environment variable OS_USERNAME.
-  -o, --overwrite-token         Overrides .otc-info file.
-  -r, --region string           OTC region code. Either provide this argument or set the environment variable REGION.
+  -c, --client-id string          Client ID as set on the IdP. Either provide this argument or set the environment variable CLIENT_ID
+  -s, --client-secret string      Secret ID as set on the IdP. Either provide this argument or set the environment variable CLIENT_SECRET
+  -h, --help                      help for idp-oidc
+  -i, --idp-name string           Required for authentication with IdP.
+      --idp-url string            Required for authentication with IdP.
+      --oidc-scopes stringArray   Flag to set the scopes which are expected from the OIDC request. Either provide this argument or set the environment variable OIDC_SCOPES (default [openid])
+  -d, --os-domain-name string     OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
+  -o, --overwrite-token           Overrides .otc-info file.
+  -r, --region string             OTC region code. Either provide this argument or set the environment variable REGION.
 ```
 
 ## `otc-auth login idp-saml`
@@ -438,4 +448,48 @@ otc-auth projects list [flags]
 
 ```text
   -h, --help   help for list
+```
+
+## `otc-auth temp-access-token`
+
+Manage AK/SK.
+
+```text
+otc-auth temp-access-token [flags]
+```
+
+### Command Flags
+
+```text
+  -h, --help                    help for temp-access-token
+  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
+```
+
+## `otc-auth temp-access-token create`
+
+Manage temporary AK/SK
+
+```text
+otc-auth temp-access-token create [flags]
+```
+
+### Command Flags
+
+```text
+  -t, --duration-seconds int   The token's lifetime, in seconds. Valid times are between 900 and 86400 seconds. (default 900)
+  -h, --help                   help for create
+```
+
+## `otc-auth temp-access-token help`
+
+Help about any command
+
+```text
+otc-auth temp-access-token help [command] [flags]
+```
+
+### Command Flags
+
+```text
+  -h, --help   help for help
 ```
