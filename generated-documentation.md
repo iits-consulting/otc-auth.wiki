@@ -147,6 +147,7 @@ otc-auth cce get-kube-config [flags]
   -c, --cluster string           Name of the clusterArg you want to access. Either provide this argument or set the environment variable CLUSTER_NAME.
   -v, --days-valid int           Period (in days) that the config will be valid. (default 7)
   -h, --help                     help for get-kube-config
+  -r, --region string            OTC region code. Either provide this argument or set the environment variable REGION.
   -l, --target-location string   Where the kube config should be saved (default "~/.kube/config")
 ```
 
@@ -175,7 +176,8 @@ otc-auth cce list [flags]
 ### Command Flags
 
 ```text
-  -h, --help   help for list
+  -h, --help            help for list
+  -r, --region string   OTC region code. Either provide this argument or set the environment variable REGION.
 ```
 
 ## `otc-auth completion`
