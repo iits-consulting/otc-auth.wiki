@@ -46,7 +46,7 @@ otc-auth [command] [global flags] [command flags]
 
 ## `otc-auth access-token`
 
-Manage AK/SK.
+Manage AK/SK
 
 ```text
 otc-auth access-token [flags]
@@ -56,12 +56,12 @@ otc-auth access-token [flags]
 
 ```text
   -h, --help                    help for access-token
-  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
+  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
 ```
 
 ## `otc-auth access-token create`
 
-Create new AK/SK.
+Create new AK/SK
 
 ```text
 otc-auth access-token create [flags]
@@ -76,7 +76,7 @@ otc-auth access-token create [flags]
 
 ## `otc-auth access-token delete`
 
-Delete existing AK/SKs.
+Delete existing AK/SKs
 
 ```text
 otc-auth access-token delete [flags]
@@ -86,7 +86,7 @@ otc-auth access-token delete [flags]
 
 ```text
   -h, --help           help for delete
-  -t, --token string   The AK/SK token to delete.
+  -t, --token string   The AK/SK token to delete
 ```
 
 ## `otc-auth access-token help`
@@ -105,7 +105,7 @@ otc-auth access-token help [command] [flags]
 
 ## `otc-auth access-token list`
 
-List existing AK/SKs.
+List existing AK/SKs
 
 ```text
 otc-auth access-token list [flags]
@@ -119,7 +119,7 @@ otc-auth access-token list [flags]
 
 ## `otc-auth cce`
 
-Manage Cloud Container Engine.
+Manage Cloud Container Engine
 
 ```text
 otc-auth cce [flags]
@@ -129,13 +129,13 @@ otc-auth cce [flags]
 
 ```text
   -h, --help                     help for cce
-  -d, --os-domain-name string    OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
-  -p, --os-project-name string   Name of the project you want to access. Either provide this argument or set the environment variable OS_PROJECT_NAME.
+  -d, --os-domain-name string    OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
+  -p, --os-project-name string   Name of the project you want to access. Either provide this argument or set the environment variable OS_PROJECT_NAME
 ```
 
 ## `otc-auth cce get-kube-config`
 
-Get remote kube config and merge it with existing local config file.
+Get remote kube config and merge it with existing local config file
 
 ```text
 otc-auth cce get-kube-config [flags]
@@ -144,10 +144,11 @@ otc-auth cce get-kube-config [flags]
 ### Command Flags
 
 ```text
-  -c, --cluster string           Name of the clusterArg you want to access. Either provide this argument or set the environment variable CLUSTER_NAME.
-  -v, --days-valid int           Period (in days) that the config will be valid. (default 7)
+  -c, --cluster string           Name of the clusterArg you want to access. Either provide this argument or set the environment variable CLUSTER_NAME
+  -v, --days-valid int           Period (in days) that the config will be valid (default 7)
   -h, --help                     help for get-kube-config
-  -r, --region string            OTC region code. Either provide this argument or set the environment variable REGION.
+  -r, --region string            OTC region code. Either provide this argument or set the environment variable REGION
+  -s, --server string            Override the server attribute in the kube config with the specified value
   -l, --target-location string   Where the kube config should be saved (default "~/.kube/config")
 ```
 
@@ -167,7 +168,7 @@ otc-auth cce help [command] [flags]
 
 ## `otc-auth cce list`
 
-Lists Project Clusters in CCE.
+Lists Project Clusters in CCE
 
 ```text
 otc-auth cce list [flags]
@@ -177,7 +178,7 @@ otc-auth cce list [flags]
 
 ```text
   -h, --help            help for list
-  -r, --region string   OTC region code. Either provide this argument or set the environment variable REGION.
+  -r, --region string   OTC region code. Either provide this argument or set the environment variable REGION
 ```
 
 ## `otc-auth completion`
@@ -262,7 +263,7 @@ otc-auth help [command] [flags]
 
 ## `otc-auth login`
 
-Login to the Open Telekom Cloud and receive an unscoped token.
+Login to the Open Telekom Cloud and receive an unscoped token
 
 ```text
 otc-auth login [flags]
@@ -290,7 +291,7 @@ otc-auth login help [command] [flags]
 
 ## `otc-auth login iam`
 
-Login to the Open Telekom Cloud through its Identity and Access Management system and receive an unscoped token.
+Login to the Open Telekom Cloud through its Identity and Access Management system and receive an unscoped token
 
 ```text
 otc-auth login iam [flags]
@@ -300,18 +301,18 @@ otc-auth login iam [flags]
 
 ```text
   -h, --help                       help for iam
-  -d, --os-domain-name string      OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
-  -p, --os-password string         Password for the OTC IAM system. Either provide this argument or set the environment variable OS_PASSWORD.
-      --os-user-domain-id string   User Id number, can be obtained on the "My Credentials page" on the OTC. Required if --totp is provided.  Either provide this argument or set the environment variable OS_USER_DOMAIN_ID.
-  -u, --os-username string         Username for the OTC IAM system. Either provide this argument or set the environment variable OS_USERNAME.
-  -o, --overwrite-token            Overrides .otc-info file.
-  -r, --region string              OTC region code. Either provide this argument or set the environment variable REGION.
-  -t, --totp string                6-digit time-based one-time password (TOTP) used for the MFA login flow. Required together with the user-domain-id.
+  -d, --os-domain-name string      OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
+  -p, --os-password string         Password for the OTC IAM system. Either provide this argument or set the environment variable OS_PASSWORD
+      --os-user-domain-id string   User Id number, can be obtained on the "My Credentials page" on the OTC. Required if --totp is provided.  Either provide this argument or set the environment variable OS_USER_DOMAIN_ID
+  -u, --os-username string         Username for the OTC IAM system. Either provide this argument or set the environment variable OS_USERNAME
+  -o, --overwrite-token            Overrides .otc-info file
+  -r, --region string              OTC region code. Either provide this argument or set the environment variable REGION
+  -t, --totp string                6-digit time-based one-time password (TOTP) used for the MFA login flow. Required together with the user-domain-id
 ```
 
 ## `otc-auth login idp-oidc`
 
-Login to the Open Telekom Cloud through an Identity Provider and OIDC and receive an unscoped token.
+Login to the Open Telekom Cloud through an Identity Provider and OIDC and receive an unscoped token
 
 ```text
 otc-auth login idp-oidc [flags]
@@ -323,17 +324,17 @@ otc-auth login idp-oidc [flags]
   -c, --client-id string          Client ID as set on the IdP. Either provide this argument or set the environment variable CLIENT_ID
   -s, --client-secret string      Secret ID as set on the IdP. Either provide this argument or set the environment variable CLIENT_SECRET
   -h, --help                      help for idp-oidc
-  -i, --idp-name string           Required for authentication with IdP.
-      --idp-url string            Required for authentication with IdP.
+  -i, --idp-name string           Required for authentication with IdP
+      --idp-url string            Required for authentication with IdP
       --oidc-scopes stringArray   Flag to set the scopes which are expected from the OIDC request. Either provide this argument or set the environment variable OIDC_SCOPES (default [openid])
-  -d, --os-domain-name string     OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
-  -o, --overwrite-token           Overrides .otc-info file.
-  -r, --region string             OTC region code. Either provide this argument or set the environment variable REGION.
+  -d, --os-domain-name string     OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
+  -o, --overwrite-token           Overrides .otc-info file
+  -r, --region string             OTC region code. Either provide this argument or set the environment variable REGION
 ```
 
 ## `otc-auth login idp-saml`
 
-Login to the Open Telekom Cloud through an Identity Provider and SAML and receive an unscoped token.
+Login to the Open Telekom Cloud through an Identity Provider and SAML and receive an unscoped token
 
 ```text
 otc-auth login idp-saml [flags]
@@ -343,13 +344,13 @@ otc-auth login idp-saml [flags]
 
 ```text
   -h, --help                    help for idp-saml
-  -i, --idp-name string         Required for authentication with IdP.
-      --idp-url string          Required for authentication with IdP.
-  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
-  -p, --os-password string      Password for the OTC IAM system. Either provide this argument or set the environment variable OS_PASSWORD.
-  -u, --os-username string      Username for the OTC IAM system. Either provide this argument or set the environment variable OS_USERNAME.
-  -o, --overwrite-token         Overrides .otc-info file.
-  -r, --region string           OTC region code. Either provide this argument or set the environment variable REGION.
+  -i, --idp-name string         Required for authentication with IdP
+      --idp-url string          Required for authentication with IdP
+  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
+  -p, --os-password string      Password for the OTC IAM system. Either provide this argument or set the environment variable OS_PASSWORD
+  -u, --os-username string      Username for the OTC IAM system. Either provide this argument or set the environment variable OS_USERNAME
+  -o, --overwrite-token         Overrides .otc-info file
+  -r, --region string           OTC region code. Either provide this argument or set the environment variable REGION
 ```
 
 ## `otc-auth login remove`
@@ -364,7 +365,7 @@ otc-auth login remove [flags]
 
 ```text
   -h, --help                    help for remove
-  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
+  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
 ```
 
 ## `otc-auth openstack`
@@ -392,7 +393,7 @@ otc-auth openstack config-create [flags]
 ### Command Flags
 
 ```text
-  -l, --config-location string   Where the config should be saved. (default "~/.config/openstack/clouds.yaml")
+  -l, --config-location string   Where the config should be saved (default "~/.config/openstack/clouds.yaml")
   -h, --help                     help for config-create
 ```
 
@@ -454,7 +455,7 @@ otc-auth projects list [flags]
 
 ## `otc-auth temp-access-token`
 
-Manage AK/SK.
+Manage AK/SK
 
 ```text
 otc-auth temp-access-token [flags]
@@ -464,7 +465,7 @@ otc-auth temp-access-token [flags]
 
 ```text
   -h, --help                    help for temp-access-token
-  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME.
+  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
 ```
 
 ## `otc-auth temp-access-token create`
@@ -478,7 +479,7 @@ otc-auth temp-access-token create [flags]
 ### Command Flags
 
 ```text
-  -t, --duration-seconds int   The token's lifetime, in seconds. Valid times are between 900 and 86400 seconds. (default 900)
+  -t, --duration-seconds int   The token's lifetime, in seconds. Valid times are between 900 and 86400 seconds (default 900)
   -h, --help                   help for create
 ```
 
