@@ -147,8 +147,9 @@ otc-auth cce get-kube-config [flags]
   -c, --cluster string           Name of the clusterArg you want to access. Either provide this argument or set the environment variable CLUSTER_NAME
   -v, --days-valid int           Period (in days) that the config will be valid (default 7)
   -h, --help                     help for get-kube-config
-  -r, --region string            OTC region code. Either provide this argument or set the environment variable REGION
+  -o, --output                   Output fetched kube config to stdout instead of merging it with your existing kube config
   -s, --server string            Override the server attribute in the kube config with the specified value
+      --skip-kube-tls            Setting this adds the insecure-skip-tls-verify rule to the config for every cluster
   -l, --target-location string   Where the kube config should be saved (default "~/.kube/config")
 ```
 
@@ -177,8 +178,7 @@ otc-auth cce list [flags]
 ### Command Flags
 
 ```text
-  -h, --help            help for list
-  -r, --region string   OTC region code. Either provide this argument or set the environment variable REGION
+  -h, --help   help for list
 ```
 
 ## `otc-auth completion`
