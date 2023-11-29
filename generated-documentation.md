@@ -321,15 +321,15 @@ otc-auth login idp-oidc [flags]
 ### Command Flags
 
 ```text
-  -c, --client-id string          Client ID as set on the IdP. Either provide this argument or set the environment variable CLIENT_ID
-  -s, --client-secret string      Secret ID as set on the IdP. Either provide this argument or set the environment variable CLIENT_SECRET
-  -h, --help                      help for idp-oidc
-  -i, --idp-name string           Required for authentication with IdP
-      --idp-url string            Required for authentication with IdP
-      --oidc-scopes stringArray   Flag to set the scopes which are expected from the OIDC request. Either provide this argument or set the environment variable OIDC_SCOPES (default [openid])
-  -d, --os-domain-name string     OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
-  -o, --overwrite-token           Overrides .otc-info file
-  -r, --region string             OTC region code. Either provide this argument or set the environment variable REGION
+  -c, --client-id string        Client ID as set on the IdP. Either provide this argument or set the environment variable CLIENT_ID
+  -s, --client-secret string    Secret ID as set on the IdP. Either provide this argument or set the environment variable CLIENT_SECRET
+  -h, --help                    help for idp-oidc
+  -i, --idp-name string         Required for authentication with IdP
+      --idp-url string          Required for authentication with IdP
+      --oidc-scopes strings     Flag to set the scopes which are expected from the OIDC request. Either provide this argument or set the environment variable OIDC_SCOPES (default [openid])
+  -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
+  -o, --overwrite-token         Overrides .otc-info file
+  -r, --region string           OTC region code. Either provide this argument or set the environment variable REGION
 ```
 
 ## `otc-auth login idp-saml`
