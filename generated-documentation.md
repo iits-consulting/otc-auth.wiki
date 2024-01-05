@@ -307,7 +307,7 @@ otc-auth login iam [flags]
   -u, --os-username string         Username for the OTC IAM system. Either provide this argument or set the environment variable OS_USERNAME
   -o, --overwrite-token            Overrides .otc-info file
   -r, --region string              OTC region code. Either provide this argument or set the environment variable REGION
-  -t, --totp string                6-digit time-based one-time password (TOTP) used for the MFA login flow. Required together with the user-domain-id
+  -t, --totp string                6-digit time-based one-time password (TOTP) used for the MFA login flow. Needs to be used in conjunction with the os-user-domain-id flag or the OS_USER_DOMAIN_ID environment variable
 ```
 
 ## `otc-auth login idp-oidc`
