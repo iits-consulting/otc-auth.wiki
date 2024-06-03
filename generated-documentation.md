@@ -9,7 +9,16 @@ otc-auth [command] [global flags] [command flags]
 ### Global Flags
 
 ```text
-      --skip-tls-verification   Skip TLS Verification. This is insecure. Either provide this argument or set the environment variable SKIP_TLS_VERIFICATION
+      --alsologtostderr                   log to standard error as well as files
+      --log_backtrace_at traceLocations   when logging hits line file:N, emit a stack trace
+      --log_dir string                    If non-empty, write log files in this directory
+      --log_link string                   If non-empty, add symbolic links in this directory to the log files
+      --logbuflevel int                   Buffer log messages logged at this level or lower (-1 means don't buffer; 0 means buffer INFO only; ...). Has limited applicability on non-prod platforms.
+      --logtostderr                       log to standard error instead of files
+      --skip-tls-verification             Skip TLS Verification. This is insecure. Either provide this argument or set the environment variable SKIP_TLS_VERIFICATION
+      --stderrthreshold severityFlag      logs at or above this threshold go to stderr (default 2)
+  -v, --v Level                           log level for V logs
+      --vmodule vModuleFlag               comma-separated list of pattern=N settings for file-filtered logging
 ```
 
 ### Commands
@@ -72,6 +81,7 @@ otc-auth access-token create [flags]
 ```text
   -s, --description string   Description of the token (default "Token by otc-auth")
   -h, --help                 help for create
+  -o, --output               Output contents of what would be written to ak-sk-env.sh to stdout instead
 ```
 
 ## `otc-auth access-token delete`
@@ -145,7 +155,7 @@ otc-auth cce get-kube-config [flags]
 
 ```text
   -c, --cluster string           Name of the clusterArg you want to access. Either provide this argument or set the environment variable CLUSTER_NAME
-  -v, --days-valid int           Period (in days) that the config will be valid (default 7)
+      --days-valid int           Period (in days) that the config will be valid (default 7)
   -h, --help                     help for get-kube-config
   -o, --output                   Output fetched kube config to stdout instead of merging it with your existing kube config
   -s, --server string            Override the server attribute in the kube config with the specified value
@@ -481,6 +491,7 @@ otc-auth temp-access-token create [flags]
 ```text
   -t, --duration-seconds int   The token's lifetime, in seconds. Valid times are between 900 and 86400 seconds (default 900)
   -h, --help                   help for create
+  -o, --output                 Output contents of what would be written to ak-sk-env.sh to stdout instead
 ```
 
 ## `otc-auth temp-access-token help`
