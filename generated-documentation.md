@@ -154,6 +154,7 @@ otc-auth cce get-kube-config [flags]
 ### Command Flags
 
 ```text
+  -a, --alias string             Setting this changes the naming scheme for clusters in the Kube Config from {project name}/{cluster name} to the alias set
   -c, --cluster string           Name of the clusterArg you want to access. Either provide this argument or set the environment variable CLUSTER_NAME
       --days-valid int           Period (in days) that the config will be valid (default 7)
   -h, --help                     help for get-kube-config
