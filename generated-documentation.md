@@ -341,6 +341,7 @@ otc-auth login idp-oidc [flags]
   -d, --os-domain-name string   OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
   -o, --overwrite-token         Overrides .otc-info file
   -r, --region string           OTC region code. Either provide this argument or set the environment variable REGION
+      --service-account         Flag to be set when using a service account
 ```
 
 ## `otc-auth login idp-saml`
