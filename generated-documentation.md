@@ -29,6 +29,7 @@ otc-auth [command] [global flags] [command flags]
 * [otc-auth access-token help](#otc-auth-access-token-help)
 * [otc-auth access-token list](#otc-auth-access-token-list)
 * [otc-auth cce](#otc-auth-cce)
+* [otc-auth cce check-kube-certs](#otc-auth-cce-check-kube-certs)
 * [otc-auth cce get-kube-config](#otc-auth-cce-get-kube-config)
 * [otc-auth cce help](#otc-auth-cce-help)
 * [otc-auth cce list](#otc-auth-cce-list)
@@ -141,6 +142,21 @@ otc-auth cce [flags]
   -h, --help                     help for cce
   -d, --os-domain-name string    OTC domain name. Either provide this argument or set the environment variable OS_DOMAIN_NAME
   -p, --os-project-name string   Name of the project you want to access. Either provide this argument or set the environment variable OS_PROJECT_NAME
+```
+
+## `otc-auth cce check-kube-certs`
+
+Reads KubeConfig and warns when malformed or expired certificates are found.
+This does NOT check to make sure certs are correctly signed or that the hostnames are correct for your usecase.
+
+```text
+otc-auth cce check-kube-certs [flags]
+```
+
+### Command Flags
+
+```text
+  -h, --help   help for check-kube-certs
 ```
 
 ## `otc-auth cce get-kube-config`
